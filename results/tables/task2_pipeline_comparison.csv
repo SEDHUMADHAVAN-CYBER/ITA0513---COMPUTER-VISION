@@ -1,4 +1,0 @@
-pipeline,accuracy_pct,avg_ms,meets_0_6s,handles_glare,explainability,effort_new_defect
-A. Low-level only,90.0,2.97,YES,Poor,High,Low code change
-B. Low + mid-level,90.0,10.84,YES,Moderate,High,Low code change
-C. Low + mid + high-level,90.0,2256.55,YES,Moderate,Medium,Retrain + data

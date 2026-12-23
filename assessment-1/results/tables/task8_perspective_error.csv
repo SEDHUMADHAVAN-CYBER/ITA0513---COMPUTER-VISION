@@ -1,0 +1,4 @@
+case,Z_mm,apparent_diameter_px,apparent_diameter_mm,error_mm
+Tablet on foil plane (reference),300.0,106.667,8.0,0.0
+Tablet top 6mm closer (PVC blister top),294.0,108.844,8.1633,0.1633
+Telecentric lens (ideal),N/A,106.667,8.0,0.0

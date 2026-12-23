@@ -1,0 +1,4 @@
+configuration,size_error_mm_at_6mm_height,illumination_uniformity,specular_glare,cost_inr,notes
+A. Ambient hall light + standard lens,0.1633,"Poor (100Hz flicker, shadows, glare)",High on foil/PVC,Low (uses existing light),Not suitable for foil; perspective error affects measurement
+B. Diffuse dome LED + standard lens + calibration,0.1633,Good (diffuse dome) ~>90%,Low (diffuse) ,~40k-70k dome+controller,Best value; calibrate mm/px at known plane; correct residual with flat-field
+C. Diffuse dome + telecentric lens,0.0,Good (dome),Low,~1.2L-2L lens alone (may exceed budget),"Best measurement accuracy; expensive, larger/heavier"

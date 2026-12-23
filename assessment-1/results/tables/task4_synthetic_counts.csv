@@ -1,0 +1,6 @@
+pattern,expected_count,4_connectivity_count,8_connectivity_count,m_connectivity_count,4_areas,8_areas,m_areas
+diagonal_touch,2,1,1,1,[3800],[3800],[3800]
+close_gap,2,2,2,2,"[1961, 1961]","[1961, 1961]","[1961, 1961]"
+crescent_broken,1,2,1,1,"[1667, 1]",[1668],[1668]
+single_pixel_bridge,2,3,3,3,"[2091, 2091, 1]","[2091, 2091, 1]","[2091, 2091, 1]"
+noise_speckles,2,5,5,5,"[1, 1, 1961, 1961, 1]","[1, 1, 1961, 1961, 1]","[1, 1, 1961, 1961, 1]"

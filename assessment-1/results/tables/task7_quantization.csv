@@ -1,0 +1,5 @@
+bit_depth,levels,step_size,global_contrast_in_roi,max_local_diff,crack_visible_proxy,png_size_kB,storage_30days_GB_16h_day,roi_cropped_storage_30days_GB
+8,256,1,133,18,True,3313.5,21841.96,8736.79
+6,64,4,132,20,True,2047.2,13495.06,5398.02
+5,32,8,128,16,True,1523.2,10040.66,4016.27
+4,16,16,128,16,True,1171.5,7722.12,3088.85

@@ -1,0 +1,39 @@
+
+END-TO-END BLOCK DIAGRAM (Task 9 - Balanced Configuration B)
+
+[Blister strip on conveyor] --(motion 0.4 m/s, encoder pulse)--> [Photoeye/Encoder trigger]
+         |                                                             |
+         v                                                             v
+[Diffuse dome LED + strobe controller] <---- strobe pulse (0.1-0.3 ms) ----
+         |
+         v  (uniform diffuse light, low glare)
+[Optics: fixed lens f~13.8mm, calibrated mm/px, working distance 300mm]
+         |
+         v  (optical image, perspective corrected by calibration/height control)
+[Sensor: 2MP global-shutter CMOS, 1600x1200, Bayer RGGB]
+         |
+         v  (photon -> charge -> analog gain -> ADC 8/12-bit)
+[Sampling/Quantization: 1600x1200 px, 0.075 mm/px, 8-bit/12-bit]
+         |
+         v  (digital image, BGR uint8)
+[Edge PC: Python + OpenCV + NumPy]
+   |-- Low-level:  cvtColor, GaussianBlur, flat-field correction, threshold
+   |-- Mid-level:  morphology, connectedComponents, contours, HoughCircles, mean HSV/Lab
+   |-- High-level: rule checks + small ML (kNN/SVM) -> class + confidence
+         |
+         v
+[Decision: OK / MISSING / BROKEN / WRONG-COLOR / FOIL/PRINT DEFECT]
+         |                                     |
+         +--> [Pass conveyor]                  +--> [Reject gate signal + image/log saved]
+                                                       (within 0.6 s)
+[Storage: image + metadata + decision saved 30 days (2TB)]
+
+TIME BUDGET (per strip, 0.6s limit)
+- Trigger + strobe exposure: 0.3 ms
+- Sensor readout + transfer (GigE): 10-30 ms
+- Decode/copy: 2 ms
+- Low-level preprocessing: 3 ms
+- Mid-level segmentation/features: 8 ms
+- High-level rules/ML: 2 ms
+- Decision + I/O/log: 2 ms
+- Total: ~27-47 ms (well within 600 ms)

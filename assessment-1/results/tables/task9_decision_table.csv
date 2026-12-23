@@ -1,0 +1,10 @@
+decision,chosen,justification,what_if_not
+Inspection approach,C. Automated CV (with human review for rejects),"Meets 4 strips/s, deterministic, full traceability; manual cannot sustain 8h at 4 strips/s",Manual misses defects due to fatigue (regulator risk)
+Pipeline depth,B/C hybrid: Low+Mid rules + lightweight ML for ambiguous cases,Rules are explainable for audit; ML handles glare/variant defects; low-only fails on glare/print,Low-only gives false rejects on foil glare; pure black-box hard to audit
+Colour representation,HSV primary + Lab DeltaE for QA reporting,HSV separates brightness; easy thresholds; Lab gives perceptual DeltaE for audit; RGB fails under lighting change,RGB misclassifies under 2x lighting change
+Connectivity,8-connectivity with area/morphology filtering,Tablets are round separated objects; 8-conn avoids fragmenting diagonal pixel contacts; area filter removes noise,4-conn can split thin features; no morphology causes noise objects
+Sensor,B. Global-shutter area-scan CMOS + LED strobe,"Freezes motion (0.1ms blur 0.04mm < 0.4mm), no rolling skew, immune to 100Hz flicker when strobed",Rolling shutter 4ms gives 1.6mm blur -> misses 0.4mm defects
+Resolution,B. 1600x1200 (2MP),"5.33 px across 0.4mm defect (passes Nyquist); ~3.7MB/frame raw, manageable; 9ms processing",0.3MP gives 2.13 px (borderline) and higher miss risk; 6MP exceeds storage/CPU margins
+Bit depth,8-bit with controlled lighting (optionally 12-bit raw for crack audit),8-bit adequate when dome lighting gives stable contrast; 12-bit safer for 8-12 level cracks but doubles storage,5-bit causes contouring and can erase subtle cracks; unsafe for audit
+Optics/lighting,B. Diffuse dome LED + standard lens + calibration,Removes glare/flicker; calibration controls mm/px; within budget; telecentric too expensive,Ambient light causes glare and 100Hz flicker; no calibration makes mm measurements wrong
+Final config,Configuration B (Balanced),"Meets 0.6s, fits <₹2L, 2MP gives 5.3px/defect, strobe freezes motion, dome removes glare, 2TB sufficient with ROI/lossless",A fails quality; C exceeds budget

@@ -1,0 +1,4 @@
+resolution,width,height,mm_per_px,px_across_0_4mm_defect,nyquist_2px_met,preferred_3_4px_met,data_rate_MBps_at_4fps,storage_30day_GB_uncompressed,est_processing_ms,meets_0_6s,detection_accuracy_pct,miss_rate_pct,TP,FP,TN,FN
+A. 640x480 (0.3 MP),640,480,0.1875,2.133,True,False,3.69,9555.1,3.84,True,90.0,10.0,18,0,0,2
+B. 1600x1200 (2 MP),1600,1200,0.075,5.333,True,True,23.04,59719.7,24.0,True,90.0,10.0,18,0,0,2
+C. 3000x2000 (6 MP),3000,2000,0.04,10.0,True,True,72.0,186624.0,75.0,True,90.0,10.0,18,0,0,2

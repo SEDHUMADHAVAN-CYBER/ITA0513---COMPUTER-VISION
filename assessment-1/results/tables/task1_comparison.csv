@@ -1,0 +1,4 @@
+approach,accuracy_pct,time_per_strip_s,strips_per_s,inter_rater_kappa_avg,intra_rater_kappa_avg,repeatability,objectivity,traceability,cost_estimate_inr
+A. Manual inspection,100.0,2.5,0.4,1.0,0.702,Low-Medium,Low,Paper/log only,"Low capex, high recurring labor"
+B. Image-processing aid,100.0,2.0,0.5,"(improved, simulated)","(improved, simulated)",Medium,Medium,Image logs possible,Medium (camera+monitor)
+C. Automated CV,90.0,0.0173,57.91,1.0,1.0,High,High,Full image+decision logs,"Higher capex, low marginal"

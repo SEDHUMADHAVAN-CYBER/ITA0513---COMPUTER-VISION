@@ -1,0 +1,6 @@
+aspect,assessment
+"Few-shot foundation model (e.g., DINOv2 features + linear probe)",Useful for new defect types with 10-50 samples; faster than training from scratch
+Domain shift,High risk: lighting/camera/speed change invalidates old features; must recalibrate
+False accept/reject,Must measure on held-out real production images; cannot rely on synthetic only
+Traceability/audit,"Store raw image, model version, threshold, confidence, and decision; keep rule-based fallback"
+Recommendation,"Use as assist layer, not sole reject authority, until validated to <0.5% escape rate"

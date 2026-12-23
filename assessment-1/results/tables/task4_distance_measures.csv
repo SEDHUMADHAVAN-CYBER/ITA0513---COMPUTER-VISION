@@ -1,0 +1,4 @@
+measure,pixels,mm,use
+Euclidean De,160.0,12.0,Actual distance/size
+City-block D4,160,12.0,4-neighborhood movement
+Chessboard D8,160,12.0,8-neighborhood movement

@@ -1,0 +1,4 @@
+method,touching_tablets,broken_crescent_risk,noise_sensitivity,speed
+4-connectivity,Separates diagonal touches (good for counting),Can split thin diagonal links (over-count fragments),Medium,Fast (OpenCV)
+8-connectivity,May merge diagonally touching/close tablets (under-count),Keeps diagonal links (better for one object),Higher (diagonal noise links),Fast (OpenCV)
+m-connectivity,Avoids some diagonal double-links; compromise,Moderate,Medium,Slower (custom Python implementation)

@@ -1,0 +1,4 @@
+arrangement,motion_blur,rolling_skew,flicker_50Hz,color,frame_line_rate,cost,suitability
+A. Area-scan rolling shutter CMOS (USB),Depends on exposure; 4ms gives 1.6mm blur (bad),Yes (row-wise),High risk (banding/variation),Bayer CFA (good enough),Needs >=4 fps; exposure must be short,Low,Poor for 0.4 m/s without strobe
+B. Area-scan global shutter CMOS + strobe,Very low if strobe 0.1-0.5ms,No,Low if strobe-synced,Bayer or mono; global shutter common,4-10 fps easy,Medium (fits budget),Best fit
+C. Line-scan camera,Low with proper line rate/exposure,N/A (line-wise build),Can cause horizontal bands if illumination flickers,3-line or prism needed for color,5333 lines/s for square pixels,Medium-High (encoder+lighting+camera),Good but complex; overkill here

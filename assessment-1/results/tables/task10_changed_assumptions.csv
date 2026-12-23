@@ -1,0 +1,8 @@
+assumption,original,new,impact,status
+Smallest defect size,0.4 mm,0.1 mm (foil pin-hole) + coating cracks,Resolution must increase 4x in linear sampling; optics/lighting must reveal pinholes/cracks,INVALID
+Belt speed,0.4 m/s,0.8 m/s,Motion blur doubles for same exposure; line rate doubles,INVALID
+Illumination,"Indoor hall fluorescents, controllable dome",Large windows + daylight variation,Enclosure/hood required; stronger ambient rejection; auto-exposure/strobe,INVALID
+Imaging mode,Reflected-light only,Reflected + back-lighting (transmission) for coating cracks,Need second illumination/camera or dual-mode capture,INVALID
+Decision time,0.6 s (gate 0.3m at 0.4m/s=0.75s travel),0.375 s travel (0.3m at 0.8m/s); keep decision <0.3s margin,Tighter latency budget,TIGHTER
+Data volume,"2MP 8-bit, 4 strips/s","Higher res and/or dual images, 4 strips/s still but faster belt",Storage/throughput pressure; need ROI/compression,WORSE
+Budget / PC,"₹2,00,000, 4-core 16GB no GPU",Same budget and same PC,Cannot buy premium telecentric+6MP+line-scan easily; must prioritize,FIXED CONSTRAINT

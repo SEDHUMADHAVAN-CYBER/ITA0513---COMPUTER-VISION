@@ -1,4 +1,0 @@
-representation,avg_ms_per_strip,brightness_robustness,glare_behavior,hue_wrap_issue,notes
-A. RGB/BGR,0.086,Poor (channels scale with light),Poor (all channels saturate),No,Simple but lighting-sensitive
-B. HSV,0.228,Better (H separated from V),Moderate (use S/V masks),Yes (red/pink near 0/180),Good practical choice; handle wrap-around
-C. CIE Lab (DeltaE),0.427,Good (L* separate),Moderate (L* saturates at glare),No,Perceptually meaningful DeltaE for QA

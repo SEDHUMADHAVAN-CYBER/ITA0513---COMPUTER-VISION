@@ -1,0 +1,6 @@
+stage,level,input,output
+GaussianBlur / cvtColor,Low,Image (H×W×3 BGR),Denoised/gray image
+threshold / morphology,Low,Gray image,Binary mask
+findContours / HoughCircles / contourArea / mean hue,Mid,Binary/gray + image,"Regions, count, color features"
+"Rule-based decision (count==10, color match)",Mid/Decision,Feature values,OK/DEFECTIVE label
+KNN/SVM classifier (cv2.ml),High,Feature vector per tablet,Class label + confidence

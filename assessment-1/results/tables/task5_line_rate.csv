@@ -1,0 +1,7 @@
+parameter,value
+Across-belt mm/px at 1600px,0.075
+Belt speed (mm/s),400.0
+Required line rate for square pixels (lines/s),5333.33
+Line period (us),187.5
+For 0.4mm defect (>=2 samples) max line pitch mm,0.2
+Min line rate for 0.4mm defect (lines/s),2000.0

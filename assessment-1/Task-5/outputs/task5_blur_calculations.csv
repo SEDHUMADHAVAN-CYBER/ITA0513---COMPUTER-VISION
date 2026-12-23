@@ -1,0 +1,4 @@
+exposure_ms,belt_speed_mm_s,blur_mm,blur_px,smallest_defect_px_0_4mm,defect_detectable_blur_less_than_defect
+0.1,400.0,0.04,0.533,5.333,True
+1.0,400.0,0.4,5.333,5.333,False
+4.0,400.0,1.6,21.333,5.333,False
