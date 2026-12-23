@@ -1,0 +1,4 @@
+case,min_frame_rate_fps,explanation
+FOV along belt equals strip length (90mm = 90mm),Trigger-based (infinite/undefined by fixed fps); use encoder trigger when strip centered,No margin; fixed FPS may miss alignment.
+Practical with 5mm leading/trailing margin,80.0,Strip must be within 5mm window: time in window=5/400=0.0125s => 80 fps; or use trigger.
+Recommended,4 fps triggered by encoder/photoeye,One trigger per strip ensures full strip in frame with lower data rate.

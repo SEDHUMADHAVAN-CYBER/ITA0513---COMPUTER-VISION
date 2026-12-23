@@ -1,0 +1,4 @@
+representation,shape,dtype,channels,memory_bytes,note
+RGB/BGR array,"(1200, 1600, 3)",uint8,3,5760000,"OpenCV loads as BGR (row=y, col=x, channel=B,G,R)"
+HSV array,"(1200, 1600, 3)",uint8,3,5760000,"H in [0,179], S,V in [0,255] for uint8"
+Lab array,"(1200, 1600, 3)",uint8,3,5760000,"OpenCV 8-bit Lab: L in [0,255], a,b in [0,255] (shifted)"

@@ -1,0 +1,4 @@
+application,sensing_band,sampling,quantization,formation_model,key_difference
+Medical X-ray (chest/hand),"X-ray (ionizing), attenuation-based detector","High-res (e.g., 2k-4k), pixel pitch 0.1-0.2mm",12-16 bit grayscale (high dynamic range),Transmission: I = I0*exp(-integral mu dl); projection geometry,Transmission through body vs reflected light from blister
+Satellite remote sensing,Multispectral (VIS/NIR/SWIR/thermal),Ground sampling distance meters to sub-meter; pushbroom line-scan,10-14 bit radiometric,Orthographic-like at large distance; radiance/reflectance with atmosphere,"Very large distance, atmospheric effects, many bands"
+Vehicle number-plate recognition (ANPR),Visible or NIR (850nm) with IR illuminator,1080p/2MP; enough pixels per character (Nyquist on stroke width),8-bit; sometimes HDR/WDR for headlights,Perspective pinhole; plate plane approx planar; motion blur critical,"Outdoor uncontrolled lighting, fast-moving vehicles, OCR output"

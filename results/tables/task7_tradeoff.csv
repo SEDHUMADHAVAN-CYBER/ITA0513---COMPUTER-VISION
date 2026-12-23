@@ -1,0 +1,4 @@
+option,pros,cons,recommended_for
+High spatial (6MP) + 8-bit,Resolves 0.4mm defect; standard,Large files,General defects
+Medium spatial (2MP) + 12-bit,Keeps subtle crack contrast; enough pixels for 0.4mm,Needs 16-bit storage/raw pipeline,Crack-focused inspection
+Medium spatial (2MP) + 8-bit,Balanced storage and speed; adequate with good lighting,8-12 level cracks are marginal,This line with controlled lighting (chosen)

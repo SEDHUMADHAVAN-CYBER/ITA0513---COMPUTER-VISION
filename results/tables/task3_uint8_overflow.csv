@@ -1,0 +1,4 @@
+operation,result
+"cv2.add(uint8 250,10)",255
+numpy uint8 250 + 10,4
+expected saturated,255

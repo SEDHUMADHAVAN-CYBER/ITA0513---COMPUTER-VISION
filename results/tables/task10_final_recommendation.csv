@@ -1,0 +1,11 @@
+item,value
+Final recommendation,Strategy B+ (modified acquisition) as minimum; Strategy C if budget can be stretched by reuse
+Camera,"5MP global-shutter CMOS (e.g., Basler acA2440, ~₹45-60k used/refurb or lower-cost Hikvision) giving 2448px across 120mm = 0.049 mm/px (2.04 px per 0.1mm)"
+Lighting,Enclosed hood blocking daylight + diffuse dome LED strobe for reflected mode + pulsed back-light panel for transmission mode (alternate frames)
+Exposure,<=0.1 ms strobe (blur 0.08mm < 0.1mm at 0.8 m/s)
+Optics,"16mm fixed lens, calibrated; telecentric not feasible in budget"
+Processing,"ROI crop, 8-bit for surface checks, 12-bit capture for crack channel; multithreaded OpenCV; reject obvious pass early"
+Storage,Lossless PNG of ROI only; ~1-2MB/frame * 4*3600*16*30 = ~11-22 TB/30days full-frame too big; so store ROI+metadata (~200-400KB) => ~2.6-5.3 TB; use 4TB HDD or keep 30 days ROI only
+Why not A,Cannot detect 0.1mm (1.33px) and cannot see transmission cracks
+Why not full C,Dual-camera line-scan + telecentric exceeds ₹2L and CPU limits; but C's back-light idea is adopted
+Unsuitable condition,"If defect falls below 0.08mm, belt exceeds 1.2 m/s, or tablets overlap in 3D causing occlusion, this front-end is no longer reliable"

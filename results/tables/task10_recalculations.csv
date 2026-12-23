@@ -1,0 +1,5 @@
+configuration,mm_per_px,px_across_0_1mm,nyquist_met_2px,blur_mm_at_0_1ms_0_8mps,blur_px_at_0_1ms,blur_less_than_defect,line_rate_lines_per_s,notes
+Old 1600x1200,0.075,1.333,False,0.08,1.067,True,N/A (area-scan),Area-scan
+3200x2400 8MP-ish,0.0375,2.667,True,0.08,2.133,True,N/A (area-scan),Area-scan
+2448x2048 5MP,0.04902,2.04,True,0.08,1.632,True,N/A (area-scan),Area-scan
+4096x1 line-scan,0.0293,3.413,True,0.08,2.731,True,27306.7,Line-scan builds 2D

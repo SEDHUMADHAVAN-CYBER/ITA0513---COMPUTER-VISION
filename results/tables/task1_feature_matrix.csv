@@ -1,0 +1,10 @@
+feature,A_manual,B_assist,C_automated
+Speed (strips/s),0.4 (2.5s/strip),0.5,42.3
+Repeatability,Varies by inspector/fatigue,Improved but still human,Deterministic for same input
+Objectivity,Subjective,Partly subjective,Objective numeric thresholds
+Non-contact,Yes (visual) but close handling possible,Yes,"Yes, fully non-contact"
+Measurement precision,~1-2 mm visual estimate,~0.5-1 mm with zoom,Pixel-calibrated (sub-mm)
+Continuous operation,Fatigue after ~60 min,Fatigue reduced slightly,24/7 with monitoring
+Traceability,"Manual logs, no image proof",Can save images,Image + decision + timestamp stored
+Adaptability to new defects,Good human flexibility,Good human flexibility,Needs rule/model update
+Cost,"Low setup, high ongoing",Medium,"~2L capex, low ongoing"

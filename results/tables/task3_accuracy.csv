@@ -1,0 +1,10 @@
+representation,lighting,accuracy_pct,n
+A. RGB/BGR,0.8,100.0,30
+A. RGB/BGR,1.2,66.67,30
+A. RGB/BGR,all,83.33,60
+B. HSV,0.8,100.0,30
+B. HSV,1.2,100.0,30
+B. HSV,all,100.0,60
+C. CIE Lab (DeltaE),0.8,100.0,30
+C. CIE Lab (DeltaE),1.2,66.67,30
+C. CIE Lab (DeltaE),all,83.33,60

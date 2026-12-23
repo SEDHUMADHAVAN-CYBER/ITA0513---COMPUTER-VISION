@@ -1,0 +1,8 @@
+parameter,value
+FOV width (mm),120.0
+Working distance Z (mm),300.0
+Sensor width (px),1600
+Assumed pixel pitch (um),3.45
+Sensor width (mm),5.52
+Required focal length f (mm),13.8
+Formula,f = Z * sensor_width / FOV_width
